@@ -1,0 +1,7 @@
+repository = "ch55secake/lx"
+
+[artifacts]
+github_digests = true
+
+[artifacts.files]
+macos_arm64 = "lx"
