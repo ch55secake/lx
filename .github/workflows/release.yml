@@ -35,7 +35,7 @@ jobs:
           mkdir dist
           cp target/aarch64-apple-darwin/release/lx dist/
           dist/lx --version
-      - uses: ch55secake/conflux@4126024ca79e6bde9128628c9603655a29005615
+      - uses: ch55secake/conflux@9b7f41b0ed82d0302c39038b70fe7394a20450d3
         with:
           tag: ${{ steps.package.outputs.tag }}
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
@@ -60,7 +60,7 @@ jobs:
         with:
           name: release
           path: dist
-      - uses: ch55secake/conflux@4126024ca79e6bde9128628c9603655a29005615
+      - uses: ch55secake/conflux@9b7f41b0ed82d0302c39038b70fe7394a20450d3
         env:
           CONFLUX_RESONANCE_PROJECT: lx
         with:
